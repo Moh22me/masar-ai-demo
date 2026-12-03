@@ -1,0 +1,7 @@
+streamlit
+fastembed
+xgboost
+scikit-learn
+joblib
+numpy
+fpdf2
